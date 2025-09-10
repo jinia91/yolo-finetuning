@@ -1,0 +1,12 @@
+train: /Users/wonjin-choi/yolo-detection-train/KTP-SIM-PASSPORT-SEGMENTATION.v3i.yolov11/train
+val: /Users/wonjin-choi/yolo-detection-train/KTP-SIM-PASSPORT-SEGMENTATION.v3i.yolov11/valid
+
+nc: 1
+names: ['doc']
+
+roboflow:
+  workspace: visual-intelligence-studio-2
+  project: ktp-sim-passport-segmentation
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/visual-intelligence-studio-2/ktp-sim-passport-segmentation/dataset/3
